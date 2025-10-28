@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Gerador de Nomes - Amanda</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <head>
+    <!-- Google Fonts for logo and UI -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    </head>
+
+    <header class="site-header">
+      <div class="container">
+        <h1 class="logo"><span class="logo-script">Gerador</span> <span class="logo-slab">de Nomes</span></h1>
+        <p>Encontre ideias de nomes para sua marca, produto ou projeto — rápido e grátis.</p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="controls">
+        <div class="tag-input">
+          <label>Palavras-chave:</label>
+          <div class="tag-box">
+            <input id="keywordInput" placeholder="Digite e pressione Enter (ex.: café)" />
+            <button id="clearKeywords" class="small-btn">Limpar</button>
+          </div>
+          <div id="tags" class="tags"></div>
+          <div class="suggestions">
+            <span class="chip">café</span>
+            <span class="chip">verde</span>
+            <span class="chip">urbano</span>
+            <span class="chip">eco</span>
+            <span class="chip">studio</span>
+          </div>
+        </div>
+
+        <label>
+          Estilo:
+          <select id="style">
+            <option value="moderno">Moderno</option>
+            <option value="clássico">Clássico</option>
+            <option value="divertido">Divertido</option>
+          </select>
+        </label>
+
+        <label>
+          Quantidade:
+          <select id="quantity">
+            <option value="5">5</option>
+            <option value="10" selected>10</option>
+            <option value="20">20</option>
+          </select>
+        </label>
+
+        <div class="actions">
+          <button id="generate">Gerar</button>
+          <button id="copyAll">Copiar todos</button>
+          <button id="exportCsv">Exportar CSV</button>
+        </div>
+      </section>
+
+      <nav class="tabs">
+        <button class="tab-btn active" data-tab="results">Resultados</button>
+        <button class="tab-btn" data-tab="favorites">Favoritos</button>
+      </nav>
+
+      <section id="results" class="tab-panel results active">
+        <h2>Resultados</h2>
+        <ul id="resultsList" class="list"></ul>
+      </section>
+
+      <section id="favorites" class="tab-panel results">
+        <h2>Favoritos</h2>
+        <ul id="favoritesList" class="list"></ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>Feito com ♥ — teste de protótipo. Disponibilidade de domínio é simulada.</small>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
